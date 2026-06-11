@@ -1,0 +1,102 @@
+{
+  "users": [
+    {
+      "email": "u@x.com",
+      "password": "$2a$10$qNrxyLAb3h53f3cNqS5ERuIe6qNaUJRlhra9xkOEm5uoOod/CnaVG",
+      "name": "User",
+      "id": 1,
+      "workingHours": {
+        "mon": {
+          "start": "09:00",
+          "end": "18:00"
+        },
+        "tue": {
+          "start": "09:00",
+          "end": "18:00"
+        }
+      }
+    },
+    {
+      "email": "v@x.com",
+      "password": "$2a$10$J6Ox4dVfrZrMwBlIc.YX2uUvh1fOeh.jVCi7FxqMI0FFhqkOYFBBy",
+      "name": "V",
+      "id": 2
+    },
+    {
+      "email": "asadadwadawddwadd@gmail.com",
+      "password": "$2a$10$Ev.LpMgxUm/vtXisBlnH8uVI3hL9HsgXyKkUjgN5VIm6bQOhmpzOC",
+      "name": "AAAAAAAADDDDDDDD",
+      "id": 3,
+      "displayName": "AAAAAAAADDDDDDDD",
+      "timezone": "Europe/Moscow (GMT+3)",
+      "workingHours": {
+        "mon": {
+          "start": "09:00",
+          "end": "18:00"
+        },
+        "tue": {
+          "start": "09:00",
+          "end": "18:00"
+        },
+        "wed": {
+          "start": "09:00",
+          "end": "18:00"
+        },
+        "thu": {
+          "start": "09:00",
+          "end": "18:00"
+        },
+        "fri": {
+          "start": "09:00",
+          "end": "18:00"
+        },
+        "sat": {
+          "start": "09:00",
+          "end": "10:00"
+        }
+      }
+    }
+  ],
+  "services": [
+    {
+      "tag": {
+        "en": "AAAAAAAAAAAA",
+        "ru": "SSSSSSSSS"
+      },
+      "tone": "muted",
+      "duration": 60,
+      "price": 50,
+      "name": {
+        "en": "AAAAAAAAAA",
+        "ru": "SSSSSSSSS"
+      },
+      "description": {
+        "en": "SSSSSSSSSSSSSSSS",
+        "ru": "AAAAAAAAAAAAAAAA"
+      },
+      "providerId": 3,
+      "id": 1
+    }
+  ],
+  "bookings": [
+    {
+      "dateISO": "2026-06-12",
+      "time": "15:00",
+      "endTime": "16:00",
+      "durationMin": 60,
+      "serviceId": 1,
+      "service": "SSSSSSSSS",
+      "total": 50,
+      "withName": "ASDadww",
+      "initials": "A",
+      "status": "confirmed",
+      "customerEmail": "asadadwadawdd@gmail.com",
+      "customerPhone": null,
+      "notes": null,
+      "createdAt": "2026-06-11T19:24:21.158Z",
+      "customerId": 3,
+      "providerId": 3,
+      "id": 1
+    }
+  ]
+}
